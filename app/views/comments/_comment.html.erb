@@ -1,0 +1,13 @@
+<div id="<%= dom_id(comment) %>">
+  <div>
+    <strong>Content:</strong>
+    <%= comment.content %>
+  </div>
+
+  <div>
+    <strong>Updated at:</strong>
+    <%= time_tag comment.updated_at, "data-local": "time-ago" %>
+  </div>
+
+
+</div>

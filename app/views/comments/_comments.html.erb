@@ -1,0 +1,13 @@
+<h2>Comments</h2>
+
+<div id="comments">
+  <div>
+    <strong>Comments:</strong>
+    <%= render post.comments %>
+  </div>
+
+  <div>
+    <strong>New:</strong>
+    <%= render "comments/new", post: post %>
+  </div>
+</div>
